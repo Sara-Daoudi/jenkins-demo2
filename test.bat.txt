@@ -2,3 +2,5 @@
 Build en cours...
 Test OK 
 Deploy simulé 
+
+echo Nouveau build déclenché automatiquement
